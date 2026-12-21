@@ -8,10 +8,10 @@ account and no cloud service, and your recordings never leave your computer.
 
 1. Download the `.dmg` file from the **[newest release](../../releases/latest)**.
 2. Open it and drag **Meeting Notes** into **Applications**.
-3. The first time, right-click (or Control-click) the app, choose **Open**, then
-   **Open** again. If macOS still refuses, go to **System Settings → Privacy &
-   Security** and click **Open Anyway**. The app isn't notarized by Apple, so
-   this is needed once.
+3. Open it once. macOS says Apple couldn't verify it: click **Done** (not Move
+   to Trash), then go to **System Settings → Privacy & Security**, scroll to
+   Security and click **Open Anyway**, and confirm with your password. The app
+   isn't notarized by Apple, so this is needed once; updates never ask again.
 
 Needs an Apple silicon Mac (M1 or later) with macOS 12 or newer.
 
