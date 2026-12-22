@@ -6,8 +6,11 @@ account and no cloud service, and your recordings never leave your computer.
 
 ## Install
 
-1. Download the `.dmg` file from the **[newest release](../../releases/latest)**.
-2. Open it and drag **Meeting Notes** into **Applications**.
+1. Download the file ending in `mac.zip` from the
+   **[newest release](../../releases/latest)**.
+2. Double-click the zip if it didn't unzip by itself, then drag **Meeting
+   Notes** from Downloads into **Applications**. Do this before you open it, or
+   updates may not install.
 3. Open it once. macOS says Apple couldn't verify it: click **Done** (not Move
    to Trash), then go to **System Settings → Privacy & Security**, scroll to
    Security and click **Open Anyway**, and confirm with your password. The app
